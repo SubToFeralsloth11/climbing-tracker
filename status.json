@@ -1,27 +1,100 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-01-01T00:00:00+00:00",
- "now": "Setting up the project",
+ "updated": "2026-12-22T03:52:44+00:00",
+ "now": "Building the climber's body, tools and sounds",
  "tasks": [
-  {"id": "course", "name": "Test course", "detail": "Slopes, steps, a 15 m wall, an overhang, ice and a big drop.", "state": "todo"},
-  {"id": "walk", "name": "Walking and ledges", "detail": "Walk, sprint, jump, step up and pull yourself over.", "state": "todo"},
-  {"id": "climb", "name": "Two-hand climbing", "detail": "One mitten per mouse button, lunges, separate grip.", "state": "todo"},
-  {"id": "body", "name": "Your body", "detail": "Look down and see legs that find real footholds.", "state": "todo"},
-  {"id": "ice", "name": "Ice picks", "detail": "Four kinds of ice, and the grey ice gamble.", "state": "todo"},
-  {"id": "rope", "name": "Rope and anchors", "detail": "Hammer anchors, get caught, swing and lower down.", "state": "todo"},
-  {"id": "death", "name": "Instant black death", "detail": "Cut to black, total silence, wake at the campfire.", "state": "todo"},
-  {"id": "hud", "name": "Altitude, grip and sound", "detail": "Rolling height counter, grip rings and real feedback.", "state": "todo"},
-  {"id": "tests", "name": "Proof it works", "detail": "100 roped falls out of 100 caught, plus a robot climber.", "state": "todo"},
-  {"id": "feel", "name": "Feel and looks pass", "detail": "Tuned from recordings of the game running.", "state": "todo"}
+  {
+   "id": "course",
+   "name": "Test course",
+   "detail": "Slopes, steps, a 15 m wall, an overhang, ice and a big drop.",
+   "state": "active"
+  },
+  {
+   "id": "walk",
+   "name": "Walking and ledges",
+   "detail": "Walk, sprint, jump, step up and pull yourself over.",
+   "state": "todo"
+  },
+  {
+   "id": "climb",
+   "name": "Two-hand climbing",
+   "detail": "One mitten per mouse button, lunges, separate grip.",
+   "state": "todo"
+  },
+  {
+   "id": "body",
+   "name": "Your body",
+   "detail": "Look down and see legs that find real footholds.",
+   "state": "todo"
+  },
+  {
+   "id": "ice",
+   "name": "Ice picks",
+   "detail": "Four kinds of ice, and the grey ice gamble.",
+   "state": "todo"
+  },
+  {
+   "id": "rope",
+   "name": "Rope and anchors",
+   "detail": "Hammer anchors, get caught, swing and lower down.",
+   "state": "todo"
+  },
+  {
+   "id": "death",
+   "name": "Instant black death",
+   "detail": "Cut to black, total silence, wake at the campfire.",
+   "state": "todo"
+  },
+  {
+   "id": "hud",
+   "name": "Altitude, grip and sound",
+   "detail": "Rolling height counter, grip rings and real feedback.",
+   "state": "todo"
+  },
+  {
+   "id": "tests",
+   "name": "Proof it works",
+   "detail": "100 roped falls out of 100 caught, plus a robot climber.",
+   "state": "todo"
+  },
+  {
+   "id": "feel",
+   "name": "Feel and looks pass",
+   "detail": "Tuned from recordings of the game running.",
+   "state": "todo"
+  }
  ],
  "milestones": [
-  {"name": "Test wall", "state": "active"},
-  {"name": "Finished 15-minute slice", "state": "todo"},
-  {"name": "Whole mountain in rough shapes", "state": "todo"},
-  {"name": "Finish the seven areas", "state": "todo"},
-  {"name": "Story", "state": "todo"},
-  {"name": "Polish and release", "state": "todo"}
+  {
+   "name": "Test wall",
+   "state": "active"
+  },
+  {
+   "name": "Finished 15-minute slice",
+   "state": "todo"
+  },
+  {
+   "name": "Whole mountain in rough shapes",
+   "state": "todo"
+  },
+  {
+   "name": "Finish the seven areas",
+   "state": "todo"
+  },
+  {
+   "name": "Story",
+   "state": "todo"
+  },
+  {
+   "name": "Polish and release",
+   "state": "todo"
+  }
  ],
  "shots": [],
- "log": []
+ "log": [
+  {
+   "t": "2026-12-22T03:52:44+00:00",
+   "text": "Tracker is live. Work on the test wall has started."
+  }
+ ]
 }
