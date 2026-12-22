@@ -1,43 +1,43 @@
 {
  "title": "Milestone 2: the first real piece of mountain",
- "updated": "2026-12-22T06:25:35+00:00",
- "now": "Shaping the mountain by hand.",
+ "updated": "2026-12-22T06:39:36+00:00",
+ "now": "The mountain stands. Now adding food, water, fishing, campfires and the story.",
  "tasks": [
   {
    "id": "land",
    "name": "Handmade mountain",
    "detail": "Meadow, path, valley, 30 m rock wall and ledges, shaped by hand.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "look",
    "name": "The bright anime look",
    "detail": "Hard facets, blue shadows, big clouds, haze and a huge distant peak.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "water",
    "name": "Waterfall, pool and stream",
    "detail": "Moving faceted water you can wade and swim in.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "plants",
    "name": "Trees, grass and flowers",
    "detail": "Handmade pines, bushes and a meadow that sways.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "ice",
    "name": "Ice wall",
    "detail": "Blue, white and grey ice, with a grey finish onto the ledge.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "survive",
    "name": "Food, water and warmth",
    "detail": "Berries, fishing, cooking, boiling and staying warm.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "time",
@@ -96,8 +96,25 @@
    "state": "todo"
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "src": "shots/falls.jpg?1797921576",
+   "caption": "The 30 m wall and waterfall"
+  },
+  {
+   "src": "shots/icewall.jpg?1797921576",
+   "caption": "The ice wall"
+  },
+  {
+   "src": "shots/night.jpg?1797921576",
+   "caption": "The lake at night"
+  }
+ ],
  "log": [
+  {
+   "t": "2026-12-22T06:39:36+00:00",
+   "text": "First look at the real mountain: valley, waterfall, lake, ice wall and a 2,000 m peak behind it."
+  },
   {
    "t": "2026-12-22T06:25:35+00:00",
    "text": "You said the climbing is really fun, so Milestone 2 has started."
