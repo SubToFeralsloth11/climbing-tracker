@@ -1,113 +1,83 @@
 {
- "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T06:12:08+00:00",
- "now": "Your fixes are in. Try the new Big leaps route.",
+ "title": "Milestone 2: the first real piece of mountain",
+ "updated": "2026-12-22T06:25:35+00:00",
+ "now": "Shaping the mountain by hand.",
  "tasks": [
   {
-   "id": "course",
-   "name": "Test course",
-   "detail": "Slopes, steps, a 15 m wall, an overhang, ice and a big drop.",
-   "state": "done"
+   "id": "land",
+   "name": "Handmade mountain",
+   "detail": "Meadow, path, valley, 30 m rock wall and ledges, shaped by hand.",
+   "state": "active"
   },
   {
-   "id": "walk",
-   "name": "Walking and ledges",
-   "detail": "Walk, sprint, jump, step up and pull yourself over.",
-   "state": "done"
+   "id": "look",
+   "name": "The bright anime look",
+   "detail": "Hard facets, blue shadows, big clouds, haze and a huge distant peak.",
+   "state": "todo"
   },
   {
-   "id": "climb",
-   "name": "Two-hand climbing",
-   "detail": "One mitten per mouse button, lunges, separate grip.",
-   "state": "done"
+   "id": "water",
+   "name": "Waterfall, pool and stream",
+   "detail": "Moving faceted water you can wade and swim in.",
+   "state": "todo"
   },
   {
-   "id": "body",
-   "name": "Your body",
-   "detail": "Look down and see legs that find real footholds.",
-   "state": "done"
+   "id": "plants",
+   "name": "Trees, grass and flowers",
+   "detail": "Handmade pines, bushes and a meadow that sways.",
+   "state": "todo"
   },
   {
    "id": "ice",
-   "name": "Ice picks",
-   "detail": "Four kinds of ice, and the grey ice gamble.",
-   "state": "done"
+   "name": "Ice wall",
+   "detail": "Blue, white and grey ice, with a grey finish onto the ledge.",
+   "state": "todo"
   },
   {
-   "id": "rope",
-   "name": "Rope and anchors",
-   "detail": "Hammer anchors, get caught, swing and lower down.",
-   "state": "done"
+   "id": "survive",
+   "name": "Food, water and warmth",
+   "detail": "Berries, fishing, cooking, boiling and staying warm.",
+   "state": "todo"
   },
   {
-   "id": "death",
-   "name": "Instant black death",
-   "detail": "Cut to black, total silence, wake at the campfire.",
-   "state": "done"
+   "id": "time",
+   "name": "Day, night and weather",
+   "detail": "Sunrise to stars, clouds and light rain.",
+   "state": "todo"
   },
   {
-   "id": "hud",
-   "name": "Altitude, grip and sound",
-   "detail": "Rolling height counter, grip rings and real feedback.",
-   "state": "done"
+   "id": "ui",
+   "name": "Title, pause and HUD",
+   "detail": "The title over the mountain, captions and loading symbol.",
+   "state": "todo"
   },
   {
-   "id": "tests",
-   "name": "Proof it works",
-   "detail": "100 roped falls out of 100 caught, plus a robot climber.",
-   "state": "done"
+   "id": "story",
+   "name": "Opening cutscene",
+   "detail": "Stuck at 99% in the tent.",
+   "state": "todo"
   },
   {
-   "id": "feel",
-   "name": "Feel and looks pass",
-   "detail": "Tuned from recordings of the game running.",
-   "state": "done"
+   "id": "sound",
+   "name": "Sound and music",
+   "detail": "Birds, wind, water, fire and a small melody.",
+   "state": "todo"
   },
   {
-   "id": "gait",
-   "name": "New walk and run",
-   "detail": "Real strides. No more hopping or stuttering feet.",
-   "state": "done"
-  },
-  {
-   "id": "jump",
-   "name": "Charged jumps and big leaps",
-   "detail": "Hold Space to wind up, let go to fly.",
-   "state": "done"
-  },
-  {
-   "id": "arms",
-   "name": "Rope and crossed-arm poses",
-   "detail": "Hands hold the rope properly and arms stop tangling.",
-   "state": "done"
-  },
-  {
-   "id": "legs",
-   "name": "Climbing legs",
-   "detail": "Knees point at the rock, not out like a frog.",
-   "state": "done"
-  },
-  {
-   "id": "edge",
-   "name": "Easier edges",
-   "detail": "Grabbing the top and pulling over is more forgiving.",
-   "state": "done"
-  },
-  {
-   "id": "tent",
-   "name": "New tent and harness loop",
-   "detail": "Both rebuilt from scratch.",
-   "state": "done"
+   "id": "proof",
+   "name": "Played start to end",
+   "detail": "A robot plays the whole route, and the speed is measured.",
+   "state": "todo"
   }
  ],
  "milestones": [
   {
    "name": "Test wall",
-   "state": "active"
+   "state": "done"
   },
   {
    "name": "Finished 15-minute slice",
-   "state": "todo"
+   "state": "active"
   },
   {
    "name": "Whole mountain in rough shapes",
@@ -126,33 +96,12 @@
    "state": "todo"
   }
  ],
- "shots": [
-  {
-   "src": "shots/leap.jpg?1797919928",
-   "caption": "Wound up: the ring is full and the far hold is marked"
-  },
-  {
-   "src": "shots/flying.jpg?1797919928",
-   "caption": "Mid-leap"
-  },
-  {
-   "src": "shots/tent.jpg?1797919928",
-   "caption": "The new tent"
-  },
-  {
-   "src": "shots/rope.jpg?1797919928",
-   "caption": "Hanging from an anchor"
-  },
-  {
-   "src": "shots/legs.jpg?1797919928",
-   "caption": "Climbing legs"
-  },
-  {
-   "src": "shots/run.jpg?1797919928",
-   "caption": "The new run"
-  }
- ],
+ "shots": [],
  "log": [
+  {
+   "t": "2026-12-22T06:25:35+00:00",
+   "text": "You said the climbing is really fun, so Milestone 2 has started."
+  },
   {
    "t": "2026-12-22T06:12:08+00:00",
    "text": "All 72 checks pass. Climbing up a 2.6 m gap now works with a full wind-up."
@@ -190,5 +139,5 @@
    "text": "Tracker is live. Work on the test wall has started."
   }
  ],
- "finished": true
+ "finished": false
 }
