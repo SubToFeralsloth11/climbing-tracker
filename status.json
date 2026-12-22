@@ -1,7 +1,7 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T04:19:24+00:00",
- "now": "Milestone 1 is built. Your turn to climb it.",
+ "updated": "2026-12-22T05:42:56+00:00",
+ "now": "Fixing everything you found while playing.",
  "tasks": [
   {
    "id": "course",
@@ -62,6 +62,42 @@
    "name": "Feel and looks pass",
    "detail": "Tuned from recordings of the game running.",
    "state": "done"
+  },
+  {
+   "id": "gait",
+   "name": "New walk and run",
+   "detail": "Real strides. No more hopping or stuttering feet.",
+   "state": "active"
+  },
+  {
+   "id": "jump",
+   "name": "Charged jumps and big leaps",
+   "detail": "Hold Space to wind up, let go to fly.",
+   "state": "active"
+  },
+  {
+   "id": "arms",
+   "name": "Rope and crossed-arm poses",
+   "detail": "Hands hold the rope properly and arms stop tangling.",
+   "state": "active"
+  },
+  {
+   "id": "legs",
+   "name": "Climbing legs",
+   "detail": "Knees point at the rock, not out like a frog.",
+   "state": "active"
+  },
+  {
+   "id": "edge",
+   "name": "Easier edges",
+   "detail": "Grabbing the top and pulling over is more forgiving.",
+   "state": "active"
+  },
+  {
+   "id": "tent",
+   "name": "New tent and harness loop",
+   "detail": "Both rebuilt from scratch.",
+   "state": "active"
   }
  ],
  "milestones": [
@@ -118,6 +154,10 @@
  ],
  "log": [
   {
+   "t": "2026-12-22T05:42:56+00:00",
+   "text": "Found the hopping: the feet never finished a step on flat ground, so they kept restarting."
+  },
+  {
    "t": "2026-12-22T04:19:24+00:00",
    "text": "Double-click Play.command in the game folder to play."
   },
@@ -146,5 +186,5 @@
    "text": "Tracker is live. Work on the test wall has started."
   }
  ],
- "finished": true
+ "finished": false
 }
