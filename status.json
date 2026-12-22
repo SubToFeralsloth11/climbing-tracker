@@ -1,7 +1,7 @@
 {
  "title": "Milestone 2: the first real piece of mountain",
- "updated": "2026-12-22T06:39:36+00:00",
- "now": "The mountain stands. Now adding food, water, fishing, campfires and the story.",
+ "updated": "2026-12-22T07:04:39+00:00",
+ "now": "Almost done. A robot is playing it start to finish.",
  "tasks": [
   {
    "id": "land",
@@ -13,61 +13,61 @@
    "id": "look",
    "name": "The bright anime look",
    "detail": "Hard facets, blue shadows, big clouds, haze and a huge distant peak.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "water",
    "name": "Waterfall, pool and stream",
    "detail": "Moving faceted water you can wade and swim in.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "plants",
    "name": "Trees, grass and flowers",
    "detail": "Handmade pines, bushes and a meadow that sways.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "ice",
    "name": "Ice wall",
    "detail": "Blue, white and grey ice, with a grey finish onto the ledge.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "survive",
    "name": "Food, water and warmth",
    "detail": "Berries, fishing, cooking, boiling and staying warm.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "time",
    "name": "Day, night and weather",
    "detail": "Sunrise to stars, clouds and light rain.",
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "ui",
    "name": "Title, pause and HUD",
    "detail": "The title over the mountain, captions and loading symbol.",
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "story",
    "name": "Opening cutscene",
    "detail": "Stuck at 99% in the tent.",
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "sound",
    "name": "Sound and music",
    "detail": "Birds, wind, water, fire and a small melody.",
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "proof",
    "name": "Played start to end",
    "detail": "A robot plays the whole route, and the speed is measured.",
-   "state": "todo"
+   "state": "active"
   }
  ],
  "milestones": [
@@ -108,9 +108,33 @@
   {
    "src": "shots/night.jpg?1797921576",
    "caption": "The lake at night"
+  },
+  {
+   "src": "shots/title.jpg?1797923079",
+   "caption": "The title screen"
+  },
+  {
+   "src": "shots/rock.jpg?1797923079",
+   "caption": "Climb anywhere: the holds are just rock"
+  },
+  {
+   "src": "shots/camp.jpg?1797923079",
+   "caption": "Cooking a fish at dusk"
+  },
+  {
+   "src": "shots/tent.jpg?1797923079",
+   "caption": "Stuck at 99%"
   }
  ],
  "log": [
+  {
+   "t": "2026-12-22T07:04:39+00:00",
+   "text": "Playing: fishing, cooking, swimming, day and night, the opening scene and the title screen."
+  },
+  {
+   "t": "2026-12-22T07:04:39+00:00",
+   "text": "Your request: climb wherever, whenever. Any rock, pillar, boulder or tree can be climbed. No marked holds, no set path."
+  },
   {
    "t": "2026-12-22T06:39:36+00:00",
    "text": "First look at the real mountain: valley, waterfall, lake, ice wall and a 2,000 m peak behind it."
