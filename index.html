@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One More Meter: progress</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 29 16 4l14 25z' fill='%231D2647'/><path d='M16 4l5 9-5-2-5 2z' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Oxanium:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1D2647;--cream:#FFF8EA;--coral:#E04A2C;--dim:#59648C;--line:#d9d6d2;--ok:#1F7A62}
+*{box-sizing:border-box;margin:0}
+body{font:400 16px/1.55 Lexend,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+.sky{background:linear-gradient(#2F7FE0,#A9E1FF);position:relative;overflow:hidden}
+.sky svg{display:block;width:100%;height:min(62vh,560px)}
+.head{position:absolute;inset:0;padding:clamp(20px,4vw,48px);color:#fff;pointer-events:none}
+h1{font:800 clamp(26px,4vw,44px)/1 Oxanium,sans-serif;letter-spacing:-.01em}
+.head p{margin-top:8px;font-weight:500}
+.pct{font:800 clamp(64px,13vw,150px)/.9 Oxanium,sans-serif;margin-top:18px;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:0 auto;padding:36px clamp(20px,4vw,48px) 80px}
+.now{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;padding-bottom:28px;border-bottom:2px solid var(--ink)}
+.dot{width:14px;height:14px;background:var(--coral);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.live .dot{animation:b 1.6s ease-in-out infinite}
+.done .dot{background:var(--ok)}
+@keyframes b{50%{transform:scale(1.5)}}
+.now strong{font-size:clamp(18px,2.4vw,24px);font-weight:600;line-height:1.3}
+.now small{grid-column:2;color:var(--dim);font-size:14px}
+.cols{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;margin-top:36px}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:36px}}
+h2{font:700 22px/1.2 Oxanium,sans-serif;margin-bottom:14px}
+ul{list-style:none;padding:0}
+.tasks li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tasks b{font-weight:600;display:block}
+.tasks span{color:var(--dim);font-size:14px}
+.mark{width:18px;height:18px;margin-top:4px;border:2px solid var(--dim);clip-path:polygon(22% 0,100% 0,100% 78%,78% 100%,0 100%,0 22%)}
+.d .mark{background:var(--ok);border-color:var(--ok)}
+.a .mark{background:var(--coral);border-color:var(--coral)}
+.log li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.log time{display:block;color:var(--dim);font-size:13px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:14px}
+.shots img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:var(--ink)}
+.shots figcaption{font-size:14px;color:var(--dim);margin-top:6px}
+section{margin-top:48px}
+.stones{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stones li{color:var(--dim)}.stones .a{color:var(--coral);font-weight:600}.stones .d{color:var(--ok);font-weight:600}
+#climber{transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="sky">
+<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 400 170 300 300 350 460 240 620 330 760 260 1200 380V560H0z" fill="#8CC9F4"/>
+  <path d="M470 560 610 420 690 300 760 250 830 110 900 40 960 130 1030 190 1080 320 1200 430V560z" fill="#7A9BE0"/>
+  <path d="M900 40 830 110 760 250 690 300 610 420 470 560H820L850 380 800 300 880 200z" fill="#F4FBFF"/>
+  <path d="M900 40 880 200 940 260 960 130z" fill="#CFE0FB"/>
+  <path d="M880 200 800 300 850 380 940 260z" fill="#DCEAFD"/>
+  <path d="M960 130 940 260 1010 330 1030 190z" fill="#6C7AA6"/>
+  <path d="M940 260 850 380 820 560H990L1010 330z" fill="#8393C4"/>
+  <path d="M1030 190 1010 330 990 560H1200V430L1080 320z" fill="#4B5A93"/>
+  <path d="M0 470 200 430 420 500 640 470 900 520 1200 480V560H0z" fill="#1F8A70"/>
+  <path d="M0 520 260 490 560 540 860 515 1200 535V560H0z" fill="#17705B"/>
+  <path id="route" d="M560 520 640 450 705 400 700 335 765 300 815 225 850 190 862 125 900 40" fill="none" stroke="#FF5A36" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <g id="climber"><path d="M-9 0 0-9 9 0 0 9z" fill="#FFC93C" stroke="#1D2647" stroke-width="3"/></g>
+</svg>
+<div class="head"><h1>One More Meter</h1><p id="ms">Milestone 1: the test wall</p><div class="pct" id="pct">0%</div></div>
+</header>
+<main>
+  <div class="now" id="now"><i class="dot"></i><strong id="nowt">Loading</strong><small id="upd"></small></div>
+  <div class="cols">
+    <div><h2>What has to work</h2><ul class="tasks" id="tasks"></ul></div>
+    <div><h2>What happened</h2><ul class="log" id="log"></ul></div>
+  </div>
+  <section id="shotsec" hidden><h2>Straight from the game</h2><div class="shots" id="shots"></div></section>
+  <section><h2>The whole climb</h2><ul class="stones" id="stones"></ul></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);let data=null;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function ago(iso){const s=Math.max(0,(Date.now()-new Date(iso))/1000);
+  if(s<60)return'just now';if(s<3600)return Math.floor(s/60)+' min ago';
+  if(s<86400)return Math.floor(s/3600)+' h ago';return new Date(iso).toLocaleDateString()}
+function tick(){if(data)$('upd').textContent='Updated '+ago(data.updated)+'. This page refreshes itself.'}
+function draw(d){data=d;
+  const p=Math.round(100*d.tasks.reduce((a,t)=>a+(t.state==='done'?1:t.state==='active'?.4:0),0)/d.tasks.length);
+  $('pct').textContent=p+'%';$('ms').textContent=d.title;$('nowt').textContent=d.now;
+  $('now').className='now '+(p===100?'done':'live');
+  const r=$('route'),q=r.getPointAtLength(r.getTotalLength()*p/100);$('climber').style.transform=`translate(${q.x}px,${q.y}px)`;
+  $('tasks').replaceChildren(...d.tasks.map(t=>{const l=el('li',t.state[0]);l.append(el('i','mark'));const b=el('div');b.append(el('b','',t.name),el('span','',t.detail+(t.state==='active'?' Working on it now.':'')));l.append(b);return l}));
+  $('log').replaceChildren(...d.log.slice(0,14).map(x=>{const l=el('li');const m=el('time','',new Date(x.t).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}));l.append(m,x.text);return l}));
+  $('shotsec').hidden=!d.shots.length;
+  $('shots').replaceChildren(...d.shots.map(s=>{const f=el('figure'),i=el('img');i.src=s.src;i.alt=s.caption;i.loading='lazy';f.append(i,el('figcaption','',s.caption));return f}));
+  $('stones').replaceChildren(...d.milestones.map((m,i)=>el('li',m.state[0],(i+1)+'. '+m.name)));tick()}
+async function load(){try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();if(!data||d.updated!==data.updated)draw(d)}catch{if(!data)$('nowt').textContent='Could not load progress. Trying again.'}}
+load();setInterval(load,15000);setInterval(tick,10000);
+</script>
+</body>
+</html>
