@@ -1,7 +1,7 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T05:42:56+00:00",
- "now": "Fixing everything you found while playing.",
+ "updated": "2026-12-22T06:12:08+00:00",
+ "now": "Your fixes are in. Try the new Big leaps route.",
  "tasks": [
   {
    "id": "course",
@@ -67,37 +67,37 @@
    "id": "gait",
    "name": "New walk and run",
    "detail": "Real strides. No more hopping or stuttering feet.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "jump",
    "name": "Charged jumps and big leaps",
    "detail": "Hold Space to wind up, let go to fly.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "arms",
    "name": "Rope and crossed-arm poses",
    "detail": "Hands hold the rope properly and arms stop tangling.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "legs",
    "name": "Climbing legs",
    "detail": "Knees point at the rock, not out like a frog.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "edge",
    "name": "Easier edges",
    "detail": "Grabbing the top and pulling over is more forgiving.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "tent",
    "name": "New tent and harness loop",
    "detail": "Both rebuilt from scratch.",
-   "state": "active"
+   "state": "done"
   }
  ],
  "milestones": [
@@ -128,31 +128,35 @@
  ],
  "shots": [
   {
-   "src": "shots/01_course.jpg?1797913164",
-   "caption": "The test course"
+   "src": "shots/leap.jpg?1797919928",
+   "caption": "Wound up: the ring is full and the far hold is marked"
   },
   {
-   "src": "shots/07_climb_down.jpg?1797913164",
-   "caption": "Looking down 10 m up the wall"
+   "src": "shots/flying.jpg?1797919928",
+   "caption": "Mid-leap"
   },
   {
-   "src": "shots/14_ice_climb.jpg?1797913164",
-   "caption": "Coming up to the grey ice"
+   "src": "shots/tent.jpg?1797919928",
+   "caption": "The new tent"
   },
   {
-   "src": "shots/15_ice_down.jpg?1797913164",
-   "caption": "Boots on the ice"
-  },
-  {
-   "src": "shots/16_rope_up.jpg?1797913164",
+   "src": "shots/rope.jpg?1797919928",
    "caption": "Hanging from an anchor"
   },
   {
-   "src": "shots/03_sprint_down.jpg?1797913164",
-   "caption": "Sprinting, looking at your own boots"
+   "src": "shots/legs.jpg?1797919928",
+   "caption": "Climbing legs"
+  },
+  {
+   "src": "shots/run.jpg?1797919928",
+   "caption": "The new run"
   }
  ],
  "log": [
+  {
+   "t": "2026-12-22T06:12:08+00:00",
+   "text": "All 72 checks pass. Climbing up a 2.6 m gap now works with a full wind-up."
+  },
   {
    "t": "2026-12-22T05:42:56+00:00",
    "text": "Found the hopping: the feet never finished a step on flat ground, so they kept restarting."
@@ -186,5 +190,5 @@
    "text": "Tracker is live. Work on the test wall has started."
   }
  ],
- "finished": false
+ "finished": true
 }
