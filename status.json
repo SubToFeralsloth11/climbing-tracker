@@ -1,73 +1,47 @@
 {
- "title": "Milestone 2: the first real piece of mountain",
- "updated": "2026-12-22T07:40:18+00:00",
- "now": "Milestone 2 is ready to play.",
+ "title": "Milestone 4: finishing the seven areas",
+ "updated": "2026-12-22T11:18:39+00:00",
+ "now": "Finishing the areas, bottom to top. First: the Trailhead.",
  "tasks": [
   {
-   "id": "land",
-   "name": "Handmade mountain",
-   "detail": "Meadow, path, valley, 30 m rock wall and ledges, shaped by hand.",
-   "state": "done"
+   "id": "trail",
+   "state": "active",
+   "name": "Trailhead"
   },
   {
-   "id": "look",
-   "name": "The bright anime look",
-   "detail": "Hard facets, blue shadows, big clouds, haze and a huge distant peak.",
-   "state": "done"
+   "id": "pine",
+   "state": "todo",
+   "name": "Pine Valley"
   },
   {
-   "id": "water",
-   "name": "Waterfall, pool and stream",
-   "detail": "Moving faceted water you can wade and swim in.",
-   "state": "done"
+   "id": "canyon",
+   "state": "todo",
+   "name": "Sun Canyon"
   },
   {
-   "id": "plants",
-   "name": "Trees, grass and flowers",
-   "detail": "Handmade pines, bushes and a meadow that sways.",
-   "state": "done"
+   "id": "hollow",
+   "state": "todo",
+   "name": "The Hollow"
   },
   {
-   "id": "ice",
-   "name": "Ice wall",
-   "detail": "Blue, white and grey ice, with a grey finish onto the ledge.",
-   "state": "done"
+   "id": "falls",
+   "state": "todo",
+   "name": "Frozen Falls"
   },
   {
-   "id": "survive",
-   "name": "Food, water and warmth",
-   "detail": "Berries, fishing, cooking, boiling and staying warm.",
-   "state": "done"
+   "id": "ridge",
+   "state": "todo",
+   "name": "Cloud Ridge"
   },
   {
-   "id": "time",
-   "name": "Day, night and weather",
-   "detail": "Sunrise to stars, clouds and light rain.",
-   "state": "done"
+   "id": "last",
+   "state": "todo",
+   "name": "The Last Meters"
   },
   {
-   "id": "ui",
-   "name": "Title, pause and HUD",
-   "detail": "The title over the mountain, captions and loading symbol.",
-   "state": "done"
-  },
-  {
-   "id": "story",
-   "name": "Opening cutscene",
-   "detail": "Stuck at 99% in the tent.",
-   "state": "done"
-  },
-  {
-   "id": "sound",
-   "name": "Sound and music",
-   "detail": "Birds, wind, water, fire and a small melody.",
-   "state": "done"
-  },
-  {
-   "id": "proof",
-   "name": "Played start to end",
-   "detail": "A robot plays the whole route, and the speed is measured.",
-   "state": "done"
+   "id": "proof4",
+   "state": "todo",
+   "name": "Checked from bottom to top"
   }
  ],
  "milestones": [
@@ -77,15 +51,15 @@
   },
   {
    "name": "Finished 15-minute slice",
-   "state": "active"
+   "state": "done"
   },
   {
    "name": "Whole mountain in rough shapes",
-   "state": "todo"
+   "state": "done"
   },
   {
    "name": "Finish the seven areas",
-   "state": "todo"
+   "state": "active"
   },
   {
    "name": "Story",
@@ -98,47 +72,27 @@
  ],
  "shots": [
   {
-   "src": "shots/falls.jpg?1797921576",
-   "caption": "The 30 m wall and waterfall"
+   "src": "shots/0_1.png?1797938319",
+   "caption": "The meadow at the bottom"
   },
   {
-   "src": "shots/icewall.jpg?1797921576",
-   "caption": "The ice wall"
+   "src": "shots/2_4.png?1797938319",
+   "caption": "Sun Canyon"
   },
   {
-   "src": "shots/night.jpg?1797921576",
-   "caption": "The lake at night"
+   "src": "shots/4_3.png?1797938319",
+   "caption": "Frozen Falls"
   },
   {
-   "src": "shots/title.jpg?1797923079",
-   "caption": "The title screen"
-  },
-  {
-   "src": "shots/rock.jpg?1797923079",
-   "caption": "Climb anywhere: the holds are just rock"
-  },
-  {
-   "src": "shots/camp.jpg?1797923079",
-   "caption": "Cooking a fish at dusk"
-  },
-  {
-   "src": "shots/tent.jpg?1797923079",
-   "caption": "Stuck at 99%"
-  },
-  {
-   "src": "shots/climber.jpg?1797925218",
-   "caption": "Climbing bare rock"
-  },
-  {
-   "src": "shots/grip.jpg?1797925218",
-   "caption": "Mittens that grip"
-  },
-  {
-   "src": "shots/lake.jpg?1797925218",
-   "caption": "The lake"
+   "src": "shots/5_3.png?1797938319",
+   "caption": "Cloud Ridge"
   }
  ],
  "log": [
+  {
+   "t": "2026-12-22T11:18:39+00:00",
+   "text": "The whole mountain stands: 0 to 2,000 m, seven areas, 18 campfires, six tools. A robot walked and climbed all of it. Runs at 120 fps."
+  },
   {
    "t": "2026-12-22T07:40:18+00:00",
    "text": "Fixed: hands now grip things, UI stays on screen, nothing floats on slopes, you can get out of all water."
@@ -200,5 +154,5 @@
    "text": "Tracker is live. Work on the test wall has started."
   }
  ],
- "finished": true
+ "finished": false
 }
