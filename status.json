@@ -1,19 +1,19 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T03:58:46+00:00",
- "now": "Writing the climbing itself: hands, arms, swing and rope",
+ "updated": "2026-12-22T04:06:20+00:00",
+ "now": "A robot climber is playing the course and finding problems",
  "tasks": [
   {
    "id": "course",
    "name": "Test course",
    "detail": "Slopes, steps, a 15 m wall, an overhang, ice and a big drop.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "walk",
    "name": "Walking and ledges",
    "detail": "Walk, sprint, jump, step up and pull yourself over.",
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "climb",
@@ -25,13 +25,13 @@
    "id": "body",
    "name": "Your body",
    "detail": "Look down and see legs that find real footholds.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "ice",
    "name": "Ice picks",
    "detail": "Four kinds of ice, and the grey ice gamble.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "rope",
@@ -43,19 +43,19 @@
    "id": "death",
    "name": "Instant black death",
    "detail": "Cut to black, total silence, wake at the campfire.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "hud",
    "name": "Altitude, grip and sound",
    "detail": "Rolling height counter, grip rings and real feedback.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "tests",
    "name": "Proof it works",
    "detail": "100 roped falls out of 100 caught, plus a robot climber.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "feel",
@@ -97,6 +97,14 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-22T04:06:20+00:00",
+   "text": "Fall 15 m and the screen is black on the same frame. Silent within 0.05 s."
+  },
+  {
+   "t": "2026-12-22T04:06:20+00:00",
+   "text": "Everything runs. The robot climbed the easy 15 m wall in 13 seconds."
+  },
   {
    "t": "2026-12-22T03:58:46+00:00",
    "text": "The climber, picks, anchors, tent and 48 sounds are made."
