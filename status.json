@@ -1,7 +1,7 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T03:52:44+00:00",
- "now": "Building the climber's body, tools and sounds",
+ "updated": "2026-12-22T03:58:46+00:00",
+ "now": "Writing the climbing itself: hands, arms, swing and rope",
  "tasks": [
   {
    "id": "course",
@@ -19,7 +19,7 @@
    "id": "climb",
    "name": "Two-hand climbing",
    "detail": "One mitten per mouse button, lunges, separate grip.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "body",
@@ -31,19 +31,19 @@
    "id": "ice",
    "name": "Ice picks",
    "detail": "Four kinds of ice, and the grey ice gamble.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "rope",
    "name": "Rope and anchors",
    "detail": "Hammer anchors, get caught, swing and lower down.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "death",
    "name": "Instant black death",
    "detail": "Cut to black, total silence, wake at the campfire.",
-   "state": "todo"
+   "state": "active"
   },
   {
    "id": "hud",
@@ -90,8 +90,17 @@
    "state": "todo"
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "src": "shots/sheet.png?1797911926",
+   "caption": "The climber's body. Yes, he's all mittens."
+  }
+ ],
  "log": [
+  {
+   "t": "2026-12-22T03:58:46+00:00",
+   "text": "The climber, picks, anchors, tent and 48 sounds are made."
+  },
   {
    "t": "2026-12-22T03:52:44+00:00",
    "text": "Tracker is live. Work on the test wall has started."
