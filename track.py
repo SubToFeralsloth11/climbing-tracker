@@ -13,12 +13,14 @@ p.add_argument("--start", action="append", default=[])
 p.add_argument("--done", action="append", default=[])
 p.add_argument("--log", action="append", default=[])
 p.add_argument("--shot", action="append", nargs=2, default=[])
+p.add_argument("--finished", action="store_true", help="turn the banner green; any other update turns it back")
 p.add_argument("--clear-shots", action="store_true")
 a = p.parse_args()
 
 d = json.loads(STATUS.read_text())
 t = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 d["updated"] = t
+d["finished"] = a.finished
 if a.now:
     d["now"] = a.now
 tasks = {x["id"]: x for x in d["tasks"]}

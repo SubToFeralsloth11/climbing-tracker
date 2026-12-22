@@ -12,6 +12,9 @@
 :root{--ink:#1D2647;--cream:#FFF8EA;--coral:#E04A2C;--dim:#59648C;--line:#d9d6d2;--ok:#1F7A62}
 *{box-sizing:border-box;margin:0}
 body{font:400 16px/1.55 Lexend,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+.banner{padding:14px clamp(20px,4vw,48px);font:800 clamp(20px,3vw,30px)/1.2 Oxanium,sans-serif;background:var(--ink);color:#fff}
+.banner.wip{background:#FFC93C;color:var(--ink)}
+.banner.fin{background:var(--ok)}
 .sky{background:linear-gradient(#2F7FE0,#A9E1FF);position:relative;overflow:hidden}
 .sky svg{display:block;width:100%;height:min(62vh,560px)}
 .head{position:absolute;inset:0;padding:clamp(20px,4vw,48px);color:#fff;pointer-events:none}
@@ -49,6 +52,7 @@ section{margin-top:48px}
 </style>
 </head>
 <body>
+<div class="banner" id="banner" role="status">Checking</div>
 <header class="sky">
 <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <path d="M0 400 170 300 300 350 460 240 620 330 760 260 1200 380V560H0z" fill="#8CC9F4"/>
@@ -85,6 +89,8 @@ function tick(){if(data)$('upd').textContent='Updated '+ago(data.updated)+'. Thi
 function draw(d){data=d;
   const p=Math.round(100*d.tasks.reduce((a,t)=>a+(t.state==='done'?1:t.state==='active'?.4:0),0)/d.tasks.length);
   $('pct').textContent=p+'%';$('ms').textContent=d.title;$('nowt').textContent=d.now;
+  $('banner').textContent=d.finished?'FINISHED. Milestone 1 is ready to play.':'NOT FINISHED YET. Still working on it.';$('banner').className='banner '+(d.finished?'fin':'wip');
+  document.title=(d.finished?'Finished':'Not finished yet')+': One More Meter';
   $('now').className='now '+(p===100?'done':'live');
   const r=$('route'),q=r.getPointAtLength(r.getTotalLength()*p/100);$('climber').style.transform=`translate(${q.x}px,${q.y}px)`;
   $('tasks').replaceChildren(...d.tasks.map(t=>{const l=el('li',t.state[0]);l.append(el('i','mark'));const b=el('div');b.append(el('b','',t.name),el('span','',t.detail+(t.state==='active'?' Working on it now.':'')));l.append(b);return l}));

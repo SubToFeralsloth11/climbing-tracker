@@ -1,7 +1,7 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T04:06:20+00:00",
- "now": "A robot climber is playing the course and finding problems",
+ "updated": "2026-12-22T04:17:04+00:00",
+ "now": "Final tests and making the Mac app",
  "tasks": [
   {
    "id": "course",
@@ -19,13 +19,13 @@
    "id": "climb",
    "name": "Two-hand climbing",
    "detail": "One mitten per mouse button, lunges, separate grip.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "body",
    "name": "Your body",
    "detail": "Look down and see legs that find real footholds.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "ice",
@@ -37,7 +37,7 @@
    "id": "rope",
    "name": "Rope and anchors",
    "detail": "Hammer anchors, get caught, swing and lower down.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "death",
@@ -49,7 +49,7 @@
    "id": "hud",
    "name": "Altitude, grip and sound",
    "detail": "Rolling height counter, grip rings and real feedback.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "tests",
@@ -61,7 +61,7 @@
    "id": "feel",
    "name": "Feel and looks pass",
    "detail": "Tuned from recordings of the game running.",
-   "state": "todo"
+   "state": "active"
   }
  ],
  "milestones": [
@@ -98,6 +98,10 @@
  ],
  "log": [
   {
+   "t": "2026-12-22T04:17:04+00:00",
+   "text": "Added a banner that says if it's finished or not."
+  },
+  {
    "t": "2026-12-22T04:06:20+00:00",
    "text": "Fall 15 m and the screen is black on the same frame. Silent within 0.05 s."
   },
@@ -113,5 +117,6 @@
    "t": "2026-12-22T03:52:44+00:00",
    "text": "Tracker is live. Work on the test wall has started."
   }
- ]
+ ],
+ "finished": false
 }
