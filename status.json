@@ -1,7 +1,7 @@
 {
  "title": "Milestone 1: the test wall",
- "updated": "2026-12-22T04:17:04+00:00",
- "now": "Final tests and making the Mac app",
+ "updated": "2026-12-22T04:19:24+00:00",
+ "now": "Milestone 1 is built. Your turn to climb it.",
  "tasks": [
   {
    "id": "course",
@@ -55,13 +55,13 @@
    "id": "tests",
    "name": "Proof it works",
    "detail": "100 roped falls out of 100 caught, plus a robot climber.",
-   "state": "active"
+   "state": "done"
   },
   {
    "id": "feel",
    "name": "Feel and looks pass",
    "detail": "Tuned from recordings of the game running.",
-   "state": "active"
+   "state": "done"
   }
  ],
  "milestones": [
@@ -92,11 +92,39 @@
  ],
  "shots": [
   {
-   "src": "shots/sheet.png?1797911926",
-   "caption": "The climber's body. Yes, he's all mittens."
+   "src": "shots/01_course.jpg?1797913164",
+   "caption": "The test course"
+  },
+  {
+   "src": "shots/07_climb_down.jpg?1797913164",
+   "caption": "Looking down 10 m up the wall"
+  },
+  {
+   "src": "shots/14_ice_climb.jpg?1797913164",
+   "caption": "Coming up to the grey ice"
+  },
+  {
+   "src": "shots/15_ice_down.jpg?1797913164",
+   "caption": "Boots on the ice"
+  },
+  {
+   "src": "shots/16_rope_up.jpg?1797913164",
+   "caption": "Hanging from an anchor"
+  },
+  {
+   "src": "shots/03_sprint_down.jpg?1797913164",
+   "caption": "Sprinting, looking at your own boots"
   }
  ],
  "log": [
+  {
+   "t": "2026-12-22T04:19:24+00:00",
+   "text": "Double-click Play.command in the game folder to play."
+  },
+  {
+   "t": "2026-12-22T04:19:24+00:00",
+   "text": "All 58 checks pass, including 100 of 100 roped falls caught."
+  },
   {
    "t": "2026-12-22T04:17:04+00:00",
    "text": "Added a banner that says if it's finished or not."
@@ -118,5 +146,5 @@
    "text": "Tracker is live. Work on the test wall has started."
   }
  ],
- "finished": false
+ "finished": true
 }
