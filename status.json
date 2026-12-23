@@ -1,7 +1,7 @@
 {
  "title": "Milestone 4: finishing the seven areas",
- "updated": "2026-12-23T01:29:07+00:00",
- "now": "Survival kit, map and story scenes are in. Ready to play on from the falls.",
+ "updated": "2026-12-23T06:36:22+00:00",
+ "now": "Cave sealed, stone stacks climbable from every side, real hitboxes and 20 new things. Ready to play.",
  "tasks": [
   {
    "id": "trail",
@@ -97,6 +97,10 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-23T06:36:22+00:00",
+   "text": "Fixed: see-through cave, rocks you could end up inside, hands through the phone, harmless falls on slopes. New: flags at tool pieces, stone stacks that point the way, your trail on the map, squinting, boxes on tall stones, skipping stones."
+  },
   {
    "t": "2026-12-23T01:29:07+00:00",
    "text": "New: pack, paper map with the next step, crafting, hunting, new fishing and cooking, camera and photos, 15 more scenes and saving anywhere."
