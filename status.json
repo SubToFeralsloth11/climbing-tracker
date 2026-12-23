@@ -1,7 +1,7 @@
 {
  "title": "Milestone 4: finishing the seven areas",
- "updated": "2026-12-22T13:09:50+00:00",
- "now": "Milestone 4 is built. Ready to play from the meadow to the summit. Story comes next.",
+ "updated": "2026-12-23T01:29:07+00:00",
+ "now": "Survival kit, map and story scenes are in. Ready to play on from the falls.",
  "tasks": [
   {
    "id": "trail",
@@ -97,6 +97,10 @@
   }
  ],
  "log": [
+  {
+   "t": "2026-12-23T01:29:07+00:00",
+   "text": "New: pack, paper map with the next step, crafting, hunting, new fishing and cooking, camera and photos, 15 more scenes and saving anywhere."
+  },
   {
    "t": "2026-12-22T13:09:50+00:00",
    "text": "All seven areas are finished: weather, animals, landmarks, side trips, music and hidden snow cracks."
